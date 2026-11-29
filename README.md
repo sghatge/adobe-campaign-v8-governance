@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio/repo-card.svg" width="520" alt="adobe-campaign-v8-governance bespoke project visual">
+<img src="assets/linkedin/10-campaign-v8-governance.svg" width="720" alt="adobe-campaign-v8-governance bespoke project visual — OPSFORGE LinkedIn showcase">
 
 **INDEPENDENT ENGINEERING PORTFOLIO · ADOBE CAMPAIGN V8 GOVERNANCE**
 
