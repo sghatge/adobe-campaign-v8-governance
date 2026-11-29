@@ -45,6 +45,9 @@ st.set_page_config(
 
 
 # GOVERNANCE_OS_V32_THEME
+# OPSFORGE_CHAPTER_ART: chapter visual shared with GitHub README and LinkedIn asset
+st.image("https://raw.githubusercontent.com/sghatge/adobe-campaign-v8-governance/main/assets/linkedin/10-campaign-v8-governance.svg", use_container_width=True, caption="OPSFORGE chapter visual · independent portfolio prototype")
+
 st.markdown("""
 <style>
 :root {
