@@ -1,0 +1,30 @@
+{
+  "title": "Enterprise Access Governance Framework for Adobe Campaign v8",
+  "edition": "public-sanitized",
+  "version": "1.0",
+  "classification": "public",
+  "synthetic_only": true,
+  "contains_real_operator_data": false,
+  "contains_environment_identifiers": false,
+  "contains_secrets": false,
+  "preferred_ingestion": [
+    "public_access_governance_framework.md",
+    "ai_ingestion_manifest.json",
+    "operator_inventory_template.csv"
+  ],
+  "allowed_ai_uses": [
+    "summarization",
+    "control mapping",
+    "risk explanation",
+    "checklist generation",
+    "gap analysis",
+    "template adaptation"
+  ],
+  "prohibited_ai_uses": [
+    "autonomous access changes",
+    "granting or revoking permissions",
+    "bypassing human approval",
+    "treating synthetic examples as real"
+  ],
+  "scope_note": "Generic reference only. Organization-specific evidence must remain in approved private systems."
+}
